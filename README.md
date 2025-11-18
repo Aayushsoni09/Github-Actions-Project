@@ -1,3 +1,6 @@
+
+<img width="891" height="655" alt="Screenshot 2025-11-10 221114" src="https://github.com/user-attachments/assets/2752ece5-4d4d-4904-ad2f-38785e006f0c" />
+
 # Capstone – GitHub Actions Major Project
 
 Top-level directories include .github/ (workflows, composite actions, and config), services/ (the microservices), deploy/kubernetes/, utils/, plus a root Taskfile.yaml used by many workflows.  ￼
@@ -12,7 +15,8 @@ Top-level directories include .github/ (workflows, composite actions, and config
 │   ├── actions/                # Composite actions (e.g., setup-dependencies)
 │   ├── utils/                  # release-please config, file-filters, etc.
 │   └── workflows/              # All workflow YAML files listed above
-├── deploy/
+├── deploy/<img width="891" height="655" alt="Screenshot 2025-11-10 221114" src="https://github.com/user-attachments/assets/10a84fdf-98fa-419d-adea-a730155d9682" />
+
 │   └── kubernetes/             # GitOps-style manifests
 ├── services/
 │   ├── go/api-golang
